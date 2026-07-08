@@ -13,7 +13,7 @@
 
 - 🐍 Python       
 - 🐼 Pandas      
-- 📊 Data Analysis  
+- 📊 Data Analysis I write this only for practice perpose i will change  this after the meeting  
         
 This repo includes:
 
