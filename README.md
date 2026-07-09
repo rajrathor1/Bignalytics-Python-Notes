@@ -1,4 +1,4 @@
-# 🐍 Bignalytics Python & Data Analysis Notes
+# 🐍 Bignalytics__Python & Data Analysis Notes
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![Pandas](https://img.shields.io/badge/Pandas-Learning-yellow)
